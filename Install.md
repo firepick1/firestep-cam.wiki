@@ -22,6 +22,6 @@ node js/server/js
 
 Open up a browser to see FireStep:
 
-http://raspberrypi/
+[http://raspberrypi/](http://raspberrypi/)
 
 
