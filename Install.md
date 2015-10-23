@@ -18,10 +18,19 @@ scripts/install.sh
 Launch the `nodejs` web server:
 
 ```bash
-node js/server/js
+node js/server.js
 ```
 
-Open up a browser to see FireStep:
+Open up a browser to see the *firestep-cam* web page:
 
-http://raspberrypi:8080/
+* [http://raspberrypi:8080/](http://raspberrypi:8080/)
+* [http://raspberrypi:8080/firestep/model](http://raspberrypi:8080/firestep/model)
 
+### FAQ
+
+* **Why port 8080?** The standard HTTP port 80 is below 1024 and normally off-limits to normal users.
+There are many solutions to this problem. The ugliest (because root should never run a web server) is to do this:
+
+```bash
+sudo node js/server.js
+```
