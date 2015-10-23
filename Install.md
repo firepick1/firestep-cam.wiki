@@ -5,8 +5,8 @@ You must have:
 * A Linux operating system
 
 ### Installation 
-Open up a console window in the directory of your choice. Note that installation
-may take up to 20m on a Raspberry Pi:
+Open up a console window in an empty directory of your choice (your home directory is fine). 
+Note that installation may take up to 20m on a Raspberry Pi:
 
 ```bash
 git clone https://github.com/firepick1/firestep-cam
