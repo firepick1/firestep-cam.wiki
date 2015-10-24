@@ -10,7 +10,7 @@ This code has been tested on:
  :--:   | :---  | :---
  OK     | Ubuntu 14.04.2 LTS (trusty) | ...
  OK     | Raspberry Pi 2 Model B (jessie) | Overclock for even better speed
- n/a    | Raspberry Pi (jessie) | BLOCKED: node vs. nodejs, npm install serialport 
+ n/a    | ~~Raspberry Pi (jessie)~~ | BLOCKED: node vs. nodejs, npm install serialport 
 
 ### Installation 
 Open up a console window in an empty directory of your choice (your home directory is fine). 
